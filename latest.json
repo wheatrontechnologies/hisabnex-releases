@@ -1,7 +1,6 @@
-
 {
-  "versionCode": 21,
-  "versionName": "1.21",
+  "versionCode": 24,
+  "versionName": "1.24",
   "apkUrl": "https://github.com/technestra/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: four Today cards on Home (Sales, Purchase, Profit, Expense), each opening its screen on Today, and an Incl. expenses switch on the profit. A Date button, with Today, This Week, This Month and All Time, on Cash and Bank, History, Reports, Customers and Suppliers. On Cash and Bank the button you tap is the one shown filled. Also since 1.20: Newest first / Oldest first on every history list."
+  "notes": "New: email login and Cloud sync with the web app, Add money / Withdraw in Cash & Bank, GST bills, more than one shop with Switch, steel units (tonne, quintal, feet), items kept in pieces and kilos, freight on purchases, and many fixes: a sale now starts at the selling rate, and entries from the web show at once."
 }
