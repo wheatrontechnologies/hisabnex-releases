@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.24",
-  "apkUrl": "https://github.com/technestra/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: email login and Cloud sync with the web app, Add money / Withdraw in Cash & Bank, GST bills, more than one shop with Switch, steel units (tonne, quintal, feet), items kept in pieces and kilos, freight on purchases, and many fixes: a sale now starts at the selling rate, and entries from the web show at once."
+  "versionCode": 26,
+  "versionName": "1.26",
+  "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
+  "notes": "New: the item form opens on your own trade's category, Home's first-steps card can be closed, a bill read from a photo or file is shown back to you before its stock goes in, a warning when a bill sells more than the stock, shop names up to 30 letters, a dark mode palette, and fixes: the next bill starts in Cash, number boxes stop at 8 digits, freight no longer counts as a Today's Expense entry, and the update check now reads the Wheatrontechnologies release page."
 }
