@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.26",
+  "versionCode": 27,
+  "versionName": "1.27",
   "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: the item form opens on your own trade's category, Home's first-steps card can be closed, a bill read from a photo or file is shown back to you before its stock goes in, a warning when a bill sells more than the stock, shop names up to 30 letters, a dark mode palette, and fixes: the next bill starts in Cash, number boxes stop at 8 digits, freight no longer counts as a Today's Expense entry, and the update check now reads the Wheatrontechnologies release page."
+  "notes": "New: plan reminders 7, 3 and 1 day before the end and 2 days of grace after it, with Renew plan and Contact Support buttons; a walk-in cash sale needs no mobile number when paid in full; Light or Dark theme only; the side bar says Online or Offline and whether your Cloud plan is on; entries the cloud could not accept are kept, counted and can be sent again; backup Merge never changes the stock and balances already on the phone; each entry shows where it was made and by whom when you open it; and fixes: sign-up details now fill My shop, Clear Cart asks first, and each shop keeps its own name and books."
 }
