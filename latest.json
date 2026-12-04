@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.27",
+  "versionCode": 28,
+  "versionName": "1.28",
   "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: plan reminders 7, 3 and 1 day before the end and 2 days of grace after it, with Renew plan and Contact Support buttons; a walk-in cash sale needs no mobile number when paid in full; Light or Dark theme only; the side bar says Online or Offline and whether your Cloud plan is on; entries the cloud could not accept are kept, counted and can be sent again; backup Merge never changes the stock and balances already on the phone; each entry shows where it was made and by whom when you open it; and fixes: sign-up details now fill My shop, Clear Cart asks first, and each shop keeps its own name and books."
+  "notes": "New: staff can log in on their own phone with their mobile number and PIN (Sale, Customers, Stock and Expenses, for 72 hours offline) with their own Home page; a staff Home page on the web; a 7-day free trial for shops that sign up on the web, with a backup download; Returns to a supplier open with the supplier's name filled in; replacement returns; History's Credit (pay later) filter also shows the later payments of those customers; and fixes: the side-bar menu, Super Admin can start a new plan from a shop's page."
 }
