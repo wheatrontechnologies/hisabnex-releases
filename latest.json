@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.29",
+  "versionCode": 30,
+  "versionName": "1.30",
   "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: staff can log in on their own phone with their mobile number and PIN (Sale, Customers, Stock and Expenses, for 72 hours offline) with their own Home page; the owner can set a staff member to see only the entries they made themselves; one setting says whether the shop takes goods back or exchanges them (web and app); barcode scanner machines work on sale and purchase bills, and a lot can have its own barcode; a staff Home page on the web; a 7-day free trial for shops that sign up on the web, with a backup download; returns to a supplier open with the supplier's name filled in; replacement returns; History's Credit (pay later) filter also shows the later payments of those customers; and fixes: scanning a barcode with the camera on a sale no longer leaves a blank screen, the side-bar menu, Super Admin can start a new plan from a shop's page."
+  "notes": "New: the web app now follows how your shop sells (retail, wholesale or both) and the language your app is in, and a change made on the web reaches your phone; shops made on the web start with a short setup. Fixes: an item's stock ledger no longer shows the opening stock as a minus once stock is bought; the bill dialog shows your shop's address. On the web, bills show returns taken off the whole bill with what was paid back, big amounts stay inside their cards, and a bill says when your shop's address or phone is missing."
 }
