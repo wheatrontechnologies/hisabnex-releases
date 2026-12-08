@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.30",
+  "versionCode": 31,
+  "versionName": "1.31",
   "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: the web app now follows how your shop sells (retail, wholesale or both) and the language your app is in, and a change made on the web reaches your phone; shops made on the web start with a short setup. Fixes: an item's stock ledger no longer shows the opening stock as a minus once stock is bought; the bill dialog shows your shop's address. On the web, bills show returns taken off the whole bill with what was paid back, big amounts stay inside their cards, and a bill says when your shop's address or phone is missing."
+  "notes": "New: GST is now worked out for each lot, as on the web. When you buy, say whether the lot comes with GST and at what rate (an item with no GST of its own can still be bought with GST for one lot, and a taxed item can come in without). When you sell, the lot's own GST is charged, and a taxed item sold from a lot bought without GST asks 'Charge GST on this line'. The lot list on a sale shows how each lot was bought. Shops without the GST plan see no change."
 }
