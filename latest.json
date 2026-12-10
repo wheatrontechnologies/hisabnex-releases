@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.31",
+  "versionCode": 32,
+  "versionName": "1.32",
   "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: GST is now worked out for each lot, as on the web. When you buy, say whether the lot comes with GST and at what rate (an item with no GST of its own can still be bought with GST for one lot, and a taxed item can come in without). When you sell, the lot's own GST is charged, and a taxed item sold from a lot bought without GST asks 'Charge GST on this line'. The lot list on a sale shows how each lot was bought. Shops without the GST plan see no change."
+  "notes": "New: Pay expenses later - save an expense now and pay it when you pay (a Payable shows in To Pay). Cloud sync is now your choice: the app asks once, you can turn it off any time, and the Plan card explains what happens when a plan or trial ends. Your data: download a copy of what we hold, or erase your account (7 days to change your mind), and agree to the privacy notice in Settings. If the cloud copy was ever erased, this phone sends everything again by itself. GST now works on every plan, with or without Cloud."
 }
