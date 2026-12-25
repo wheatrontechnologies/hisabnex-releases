@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.32",
+  "versionCode": 33,
+  "versionName": "1.33",
   "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: Pay expenses later - save an expense now and pay it when you pay (a Payable shows in To Pay). Cloud sync is now your choice: the app asks once, you can turn it off any time, and the Plan card explains what happens when a plan or trial ends. Your data: download a copy of what we hold, or erase your account (7 days to change your mind), and agree to the privacy notice in Settings. If the cloud copy was ever erased, this phone sends everything again by itself. GST now works on every plan, with or without Cloud."
+  "notes": "New: Put back a deleted entry - at the bottom of History, open Deleted entries and put an entry back within 90 days, with its stock and balance. Only the owner can. Stock value and average rates now go lot by lot, so the cards match what your goods really cost. Bills show later payments, returns and discount on separate lines. Update every phone of your shop; an older version cannot be installed over this one."
 }
