@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.33",
+  "versionCode": 34,
+  "versionName": "1.34",
   "apkUrl": "https://github.com/Wheatrontechnologies/hisabnex-releases/releases/latest/download/hisabnex-latest.apk",
-  "notes": "New: Put back a deleted entry - at the bottom of History, open Deleted entries and put an entry back within 90 days, with its stock and balance. Only the owner can. Stock value and average rates now go lot by lot, so the cards match what your goods really cost. Bills show later payments, returns and discount on separate lines. Update every phone of your shop; an older version cannot be installed over this one."
+  "notes": "New: show the customer a UPI QR with the amount, get the money, then save the bill; a bill with money due prints a QR for just what is left. Cash and online together on one bill (turn it on in Settings when every phone has 1.34). Quotations. Scan packet after packet, and print barcode labels for goods you pack yourself. Mall / Supermarket shop type. Easier forms and side menu. Backups now bring back the GST on your bills, so take a fresh backup after updating. Update every phone of your shop; an older version cannot be installed over this one."
 }
